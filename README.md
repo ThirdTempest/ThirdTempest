@@ -3,7 +3,7 @@
 # Hey, I'm John Roben Manayon 👋
 
 **3rd-Year B.S. Computer Science Student @ ACLC College of Mandaue**  
-*Building full-stack web, mobile, and AI-powered applications from Mandaue City, Cebu.*
+*Building full-stack web, mobile, and AI-powered applications from Cordova, Cebu.*
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/john-roben-manayon-94a682437/)
 [![Gmail](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:johnroben.manayon21@gmail.com)
