@@ -5,6 +5,7 @@
 **3rd-Year B.S. Computer Science Student @ ACLC College of Mandaue**  
 *Building full-stack web, mobile, and AI-powered applications from Cordova, Cebu.*
 
+[![Portfolio](https://img.shields.io/badge/Portfolio-0EA5E9?style=for-the-badge&logo=cloudflarepages&logoColor=white)](https://portfolio-robendev.pages.dev/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/john-roben-manayon-94a682437/)
 [![Gmail](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:johnroben.manayon21@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-ThirdTempest-7C3AED?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ThirdTempest)
@@ -20,6 +21,7 @@
 - 🏆 **Hackathons:** **3rd Place Overall** & **2nd Place Best Use of AI** at **Hacktoberfest Cebu 2026** (*ProjectTrack*).
 - 🛠️ **Focus:** Practical AI workflows, responsive web & mobile interfaces, and structured backend systems.
 - 🎮 **Offline:** Fast-paced FPS & tactical strategy games.
+- 🌐 **Portfolio:** [portfolio-robendev.pages.dev](https://portfolio-robendev.pages.dev/)
 
 ---
 
